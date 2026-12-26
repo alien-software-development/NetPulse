@@ -18,41 +18,41 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/alien-software-development/NetPulse/releases/download/v1.3.0/NetPulse-Setup-v1.3.0-x64.exe"><strong>⬇ Download Setup x64 (v1.3.0)</strong></a>
+  <a href="https://github.com/alien-software-development/NetPulse/releases/download/v1.3.1/NetPulse-Setup-v1.3.1-x64.exe"><strong>⬇ Download Setup x64 (v1.3.1)</strong></a>
   &nbsp;•&nbsp;
-  <a href="https://github.com/alien-software-development/NetPulse/releases/download/v1.3.0/NetPulse-Setup-v1.3.0-x86.exe"><strong>⬇ Download Setup x86 (v1.3.0)</strong></a>
+  <a href="https://github.com/alien-software-development/NetPulse/releases/download/v1.3.1/NetPulse-Setup-v1.3.1-x86.exe"><strong>⬇ Download Setup x86 (v1.3.1)</strong></a>
   &nbsp;•&nbsp;
   <a href="https://github.com/alien-software-development/NetPulse/releases/latest"><strong>🚀 Latest Release Page</strong></a>
 </p>
 
 ---
 
-## Direct Download Links (Latest Release — `v1.3.0`)
+## Direct Download Links (Latest Release — `v1.3.1`)
 
 All packages are **100% self-contained & offline** — zero .NET runtime download or internet connection needed during installation.
 
 | Edition | Architecture | File Name | Size | Direct Download Link (Path) |
 | :--- | :---: | :--- | :---: | :--- |
-| **Setup Installer (Recommended)** | **64-bit (x64)** | `NetPulse-Setup-v1.3.0-x64.exe` | `71.7 MB` | [releases/download/v1.3.0/NetPulse-Setup-v1.3.0-x64.exe](https://github.com/alien-software-development/NetPulse/releases/download/v1.3.0/NetPulse-Setup-v1.3.0-x64.exe) |
-| **Setup Installer** | **32-bit (x86)** | `NetPulse-Setup-v1.3.0-x86.exe` | `66.6 MB` | [releases/download/v1.3.0/NetPulse-Setup-v1.3.0-x86.exe](https://github.com/alien-software-development/NetPulse/releases/download/v1.3.0/NetPulse-Setup-v1.3.0-x86.exe) |
-| **Portable Standalone ZIP** | **64-bit (x64)** | `NetPulse-win-x64.zip` | `71.6 MB` | [releases/download/v1.3.0/NetPulse-win-x64.zip](https://github.com/alien-software-development/NetPulse/releases/download/v1.3.0/NetPulse-win-x64.zip) |
-| **Portable Standalone ZIP** | **32-bit (x86)** | `NetPulse-win-x86.zip` | `66.6 MB` | [releases/download/v1.3.0/NetPulse-win-x86.zip](https://github.com/alien-software-development/NetPulse/releases/download/v1.3.0/NetPulse-win-x86.zip) |
+| **Setup Installer (Recommended)** | **64-bit (x64)** | `NetPulse-Setup-v1.3.1-x64.exe` | `71.7 MB` | [releases/download/v1.3.1/NetPulse-Setup-v1.3.1-x64.exe](https://github.com/alien-software-development/NetPulse/releases/download/v1.3.1/NetPulse-Setup-v1.3.1-x64.exe) |
+| **Setup Installer** | **32-bit (x86)** | `NetPulse-Setup-v1.3.1-x86.exe` | `66.6 MB` | [releases/download/v1.3.1/NetPulse-Setup-v1.3.1-x86.exe](https://github.com/alien-software-development/NetPulse/releases/download/v1.3.1/NetPulse-Setup-v1.3.1-x86.exe) |
+| **Portable Standalone ZIP** | **64-bit (x64)** | `NetPulse-win-x64.zip` | `71.6 MB` | [releases/download/v1.3.1/NetPulse-win-x64.zip](https://github.com/alien-software-development/NetPulse/releases/download/v1.3.1/NetPulse-win-x64.zip) |
+| **Portable Standalone ZIP** | **32-bit (x86)** | `NetPulse-win-x86.zip` | `66.6 MB` | [releases/download/v1.3.1/NetPulse-win-x86.zip](https://github.com/alien-software-development/NetPulse/releases/download/v1.3.1/NetPulse-win-x86.zip) |
 | **Always Latest Release Page** | All | `releases/latest` | — | [github.com/alien-software-development/NetPulse/releases/latest](https://github.com/alien-software-development/NetPulse/releases/latest) |
 
 ### File Integrity Checksums (SHA-256)
 
 ```text
-6c7df4730c1162a82de5e953b3662e1351dc1b75b944ee75af2aa3732984d684  NetPulse-Setup-v1.3.0-x64.exe
-dba335aa5a3523f897ac2ca487d41510aa9cd1017da167ef7b9ccc15ff0cfb33  NetPulse-Setup-v1.3.0-x86.exe
-d7d6669bceca7dd0c7740321a8c0e579f41a9b25848be0f4dd5c0c15243fe387  NetPulse-win-x64.zip
-319c88ffcbce5d81ac5340b921edb687c2821feff12b0978ca6900586957dea8  NetPulse-win-x86.zip
+92ef3ea12ce7919ca4525e9dc6904e9b6fd6f023c955c7dc94d5371ce2c8a6c1  NetPulse-Setup-v1.3.1-x64.exe
+07bfa07fe7f5681b56ba3b2bea2de0ace8fb1c4b2551d39fe007d1a4b9554611  NetPulse-Setup-v1.3.1-x86.exe
+191179ba8233c8d7b389615ca9153bfa7691d468eee92f0de6820e92e2c15a4e  NetPulse-win-x64.zip
+243bcd66ee3a540f66833126042285156f4a7c8dba6f490ea261c56e609e1cd2  NetPulse-win-x86.zip
 ```
 
 ### Quick PowerShell Download (Portable Edition)
 
 ```powershell
 # 64-bit Windows (recommended)
-Invoke-WebRequest -Uri "https://github.com/alien-software-development/NetPulse/releases/download/v1.3.0/NetPulse-win-x64.zip" -OutFile "NetPulse-win-x64.zip"
+Invoke-WebRequest -Uri "https://github.com/alien-software-development/NetPulse/releases/download/v1.3.1/NetPulse-win-x64.zip" -OutFile "NetPulse-win-x64.zip"
 Expand-Archive -Path "NetPulse-win-x64.zip" -DestinationPath "$env:LOCALAPPDATA\NetPulseApp" -Force
 Start-Process "$env:LOCALAPPDATA\NetPulseApp\NetPulse.exe"
 ```
@@ -76,8 +76,8 @@ Start-Process "$env:LOCALAPPDATA\NetPulseApp\NetPulse.exe"
   - Fast, reliable offline storage in `%LocalAppData%\NetPulse\netpulse.db` (zero external database setup). Automatically migrates existing `usage.json` history on upgrade.
 - **Monthly Data Quota Alerts:**
   - Optional configurable GB monthly limit with Windows tray notification when reached.
-- **Offline `.alien` License Activation (Free 1-Year Included):**
-  - Free 1-Year activation built in, plus import/export support for `.alien` license files with remaining-days tracking.
+- **Offline `.alien` License Activation:**
+  - Copy your PC's Machine ID, request an official Free 1-Year or Pro `.alien` license from Alien Software Development, and import it offline to activate immediately.
 - **Automatic GitHub Updates (Architecture-Aware):**
   - Checks automatically on startup and periodically, picks the exact matching `x64` or `x86` package, shows a live download progress bar, and updates cleanly while keeping your history and settings safe.
 - **Zero-Admin Auto-Start on Reboot:**
@@ -88,7 +88,7 @@ Start-Process "$env:LOCALAPPDATA\NetPulseApp\NetPulse.exe"
 ## Installation Guide
 
 ### Option A — Offline Setup Installer (Recommended)
-1. Download **`NetPulse-Setup-v1.3.0-x64.exe`** (64-bit Windows) or **`NetPulse-Setup-v1.3.0-x86.exe`** (32-bit Windows).
+1. Download **`NetPulse-Setup-v1.3.1-x64.exe`** (64-bit Windows) or **`NetPulse-Setup-v1.3.1-x86.exe`** (32-bit Windows).
 2. Run the installer offline — guided setup adds Desktop & Start Menu shortcuts, optional Auto-Start, and clean uninstall via Windows **Add or Remove Programs**.
 
 ### Option B — Portable Offline ZIP
@@ -109,6 +109,9 @@ Start-Process "$env:LOCALAPPDATA\NetPulseApp\NetPulse.exe"
 
 **Windows SmartScreen showed a prompt?**
 Verify the SHA-256 checksum above, then click **More info → Run anyway**.
+
+**How do I activate a `.alien` license?**
+Open **NetPulse → License (.alien)**, copy your **Machine ID**, request a license via WhatsApp or our website, then click **Import `.alien` License...** to activate offline.
 
 **Does NetPulse work completely offline?**
 Yes. Both the installer and all core features (speed meter, SQLite history, CSV export, `.alien` activation, quota alerts) work 100% offline. Internet is only used when checking GitHub for updates.
